@@ -1,0 +1,37 @@
+{
+  "name": "ts-serialize-hooks",
+  "version": "1.0.0",
+  "description": "TypeScript serialization with before/after transform hooks — encrypt fields, parse dates, coerce types during JSON serialize/deserialize",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage"
+  },
+  "keywords": [
+    "serialization",
+    "json",
+    "hooks",
+    "transform",
+    "typescript",
+    "encrypt",
+    "dates",
+    "coerce"
+  ],
+  "author": "AVA <ava@avant-iconic.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-serialize-hooks.git"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
